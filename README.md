@@ -2,7 +2,7 @@
 
 -🔭 Currently studying webbdevelopment at Yrgo, at the moment I'm learning React and C#.  Intressted in making simple, clean and straightforward code that users easily can navigate and interact with.
 <br>
-🌱 Searching for LIA 
+🌱 LIA at Raket at the moment
 <br>
 -⚡ Fun fact: I know a lot about tea and Tolkien and have a passion for drawing and art. Past worker at Systembolaget so you can always ask me what wierd bottle to get your mother/father in law to impress.
 <br>
